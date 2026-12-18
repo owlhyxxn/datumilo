@@ -1,8 +1,15 @@
 [package]
 name = "datumilo-cli"
+description = "Command-line interface for datumilo."
 version.workspace = true
 edition.workspace = true
 license.workspace = true
 repository.workspace = true
+readme = "../../README.md"
+
+[[bin]]
+name = "datumilo"
+path = "src/main.rs"
 
 [dependencies]
+datumilo.workspace = true

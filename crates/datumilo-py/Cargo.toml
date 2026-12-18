@@ -4,5 +4,15 @@ version.workspace = true
 edition.workspace = true
 license.workspace = true
 repository.workspace = true
+publish = false
+
+[lib]
+name = "_datumilo"
+crate-type = ["cdylib"]
 
 [dependencies]
+datumilo.workspace = true
+pyo3 = { workspace = true, features = ["extension-module", "abi3-py311"] }
+
+[build-dependencies]
+pyo3-build-config.workspace = true

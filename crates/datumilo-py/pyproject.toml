@@ -1,0 +1,16 @@
+[build-system]
+requires = ["maturin>=1.16,<2"]
+build-backend = "maturin"
+
+[project]
+name = "datumilo"
+dynamic = ["version"]
+description = "Annotation dataset toolkit in Rust."
+requires-python = ">=3.11"
+
+[project.urls]
+Repository = "https://github.com/owlhyxxn/datumilo"
+
+[tool.maturin]
+python-source = "python"
+module-name = "datumilo._datumilo"

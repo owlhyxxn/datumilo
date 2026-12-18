@@ -1,3 +1,3 @@
 fn main() {
-    println!("Hello, world!");
+    println!("datumilo {}", env!("CARGO_PKG_VERSION"));
 }

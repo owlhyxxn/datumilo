@@ -11,3 +11,4 @@ repository = "https://github.com/owlhyxxn/datumilo"
 [workspace.dependencies]
 datumilo = { path = "crates/datumilo", version = "0.0.1" }
 pyo3 = "0.30"
+pyo3-build-config = "0.30"
