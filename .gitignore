@@ -1,2 +1,9 @@
 /target
 /docs/devdoc/
+
+# Python
+__pycache__/
+*.so
+*.pyd
+.venv/
+dist/
